@@ -1,219 +1,221 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mithun Prabhu R. — Systems, networks &amp; IoT</title>
+  <meta name="description" content="Mithun Prabhu R., B.Tech CSE (IoT) student at Shiv Nadar University, Chennai. Engineering projects in networking, backend development, software security and self-hosting.">
+  <link rel="canonical" href="https://mithn.in/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mithun Prabhu R. — Engineering portfolio">
+  <meta property="og:description" content="From backend APIs to the Linux server running this site. Selected projects and notes from my homelab.">
+  <meta property="og:url" content="https://mithn.in/">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="assets/icons/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="assets/icons/manifest.json">
+  <link rel="preload" href="assets/fonts/DMSans.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/InstrumentSerif-Italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/layout.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+  <a href="#main" class="skip">Skip to content</a>
+  <svg class="library" aria-hidden="true" width="0" height="0">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  </svg>
 
-    <!-- 
-      TODO
+  <header>
+    <a class="wordmark" href="#top"><img width="40" height="40" src="assets/icons/mark.svg" alt="">mithn.in</a>
+    <nav class="glass" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Work</a>
+      <a href="#homelab">Homelab</a>
+      <a href="#tools">Tools</a>
+    </nav>
+    <a class="pill ink" href="#contact">Get in touch <svg aria-hidden="true"><use href="#out"/></svg></a>
+  </header>
 
-      Upload your Unemployable (or whatever photo you like) to the assets/images folder
-      and change the name of the image below to match the uploaded one
-
-      Change the title in the <title> tag to whatever you would like the title of your portfolio to be
-
-      This should be the same across all pages.
-     -->
-    <link rel="icon" href="./assets/icons/favicon.ico" />
-		<title>Unemployables Portfolio</title>
-    <meta name="description" content="A portfolio template for the Unemployables community.">
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-		<link rel="stylesheet" href="./css/layout.css">
-    <link rel="stylesheet" href="./css/typography.css">
-    <link rel="stylesheet" href="./css/utilities.css">
-
-		<script defer src="./js/script.js"></script>
-	</head>
-	<body>
-    <!-- NAVBAR -->
-    <div class="navbar">
-      <a class="nav-title-link" href="./index.html">
-        <!-- TODO - Change the "Portfolio Title" to whatever you want displayed in the top left -->
-        <span class="nav-title">Portfolio</span>
-      </a>
-      <div class="nav-links">
-        <a class="button" href="#resume-section">
-          <span class="button-text">Resume</span>
-        </a>
-        <a class="button" href="mailto:imithunprabhu@gmail.com">
-          <span class="button-text">Contact Me</span>
-        </a>
-        <button id="dark-toggle" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
+  <main id="main">
+    <div class="hero">
+      <div class="frame stage">
+        <div class="intro">
+          <p class="label local"><span></span> Chennai, India <span id="clock"></span></p>
+          <h1><span>Mithun</span> <em>Prabhu R.</em></h1>
+          <p class="summary">I’m a Computer Science &amp; IoT student at Shiv Nadar University, Chennai. I build backend services and host this site in my homelab.</p>
+          <div class="actions">
+            <a class="pill ink" href="#projects">Explore work <svg aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="social" href="https://github.com/Mithun-08" aria-label="GitHub" title="GitHub"><img src="assets/icons/github.svg" width="23" height="23" alt=""></a>
+            <a class="social" href="https://www.linkedin.com/in/mithunprabhur/" aria-label="LinkedIn" title="LinkedIn"><img src="assets/icons/linkedin.svg" width="20" height="20" alt=""></a>
+            <a class="social" href="mailto:imithunprabhu@gmail.com" aria-label="Email Mithun" title="Email Mithun"><svg aria-hidden="true"><use href="#mail"/></svg></a>
+          </div>
+        </div>
+        <div class="sculpture">
+          <div class="object">
+            <img src="assets/images/amber-1440.webp" srcset="assets/images/amber-720.webp 720w, assets/images/amber-1440.webp 1440w" sizes="(max-width: 760px) 90vw, (max-width: 1500px) 53vw, 810px" alt="" width="1440" height="1440" fetchpriority="high">
+          </div>
+          <div class="finishes glass" role="group" aria-label="Sculpture finish" hidden>
+            <button type="button" data-form="amber" aria-label="Copper" title="Copper" aria-pressed="true"></button>
+            <button type="button" data-form="blue" aria-label="Cobalt" title="Cobalt" aria-pressed="false"></button>
+            <button type="button" data-form="black" aria-label="Graphite" title="Graphite" aria-pressed="false"></button>
+          </div>
+        </div>
       </div>
     </div>
 
-    <!-- MAIN PAGE CONTENT -->
-    <div id="main-content">
-
-      <!-- PORTFOLIO HEADER -->
-      <div id="portfolio-header">
-        <div id="portfolio-header-image-container">
-          <!-- 
-            TODO
-
-            - Change the img "src" attribute to point to the Unemployable image you uploaded (or whatever image).
-            - Change the number to point to your Unemployable & replace the OpenSea link with your own
-            - If you aren't using an Unemployable as your image, remove the entire "a" element
-          -->
-          <img src="./assets/images/1311.png" class="portfolio-header-image">
-            
+    <section id="about" class="frame chapter about">
+      <h2 id="about-section" class="label marker">About me</h2>
+      <div>
+        <p class="statement reveal">I like to follow a request all the way from a <em>device</em> to the server that answers it.</p>
+        <div class="columns">
+          <p>Studying IoT got me interested in how devices talk to one another. Running a server at home gave me a place to experiment with networking and Linux outside the classroom.</p>
+          <p>That curiosity extends to security. I’ve written tests for who can change a database record and built a pipeline that signs the software it publishes.</p>
         </div>
+        <a class="textlink" href="https://resume.mithn.in">Read my résumé <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </section>
 
-          <!-- 
-            TODO
-
-            - Change the main-title to whatver you want
-            - Change the body-text after that to a quick introduction to what you do
-            - Edit the button text if you feel like it. It will link to the projects section below.
-          -->
-        <div id="portfolio-header-text-container">
-            <div class="header-text">
-              <span class="main-title">Hi, I'm Mithun.</span>
-              <p></p>
-              <div class="body-text">I'm a CS student who's still figuring it out while tinkering with my homelab and embedded system</div>
-            </div>
-            <a class="button" id="my-work-link">
-              <span class="button-text">Check out my projects</span> 
-              <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
-            </a>
-        </div>
+    <section id="projects" class="frame work" aria-labelledby="my-work-section">
+      <div class="section-title">
+        <h2 id="my-work-section" class="display reveal">Selected <em>work</em></h2>
+        <a class="textlink" href="https://github.com/Mithun-08?tab=repositories">All repositories <svg aria-hidden="true"><use href="#out"/></svg></a>
       </div>
 
-      <!-- ABOUT SECTION -->
-      <div id="about-section" class="reveal">
-        <span class="subheader-text">About Me</span>
-        <div class="about-section-content">
-          <div class="body-text">I'm a CS student who still hasn't figured out my field. I am currently tinkering with my homelab while exploring AWS and Kubernetes. I have also worked with embedded systems and am very familiar with them.</div>
-          <div class="body-text">Right now I'm looking for a summer internship as a DevOps and Cloud Engineer so I could learn more about servers and computer networks.</div>
-        </div>
-      </div>
-
-      <!-- PROJECTS / MY WORK SECTION -->
-      <div id="my-work-section" class="reveal">
-        <span class="subheader-text">My Projects</span>
-
-        <div class="projects-container">
-          <div class="project-card reveal">
-            <img src="./assets/images/homelab.webp" class="project-image">
-            <div class="project-card-text-container">
-              <div class="subheader-text project-title">Homelab</div>
-              <div class="body-text">A self-hosted home server running 15+ services including Nextcloud, Immich, Home Assistant, and Pi-hole —  all accessible over HTTPS via Cloudflare Tunnel with zero open ports. Built on an ASUS Mini PC running Ubuntu Server headless, 24/7.</div>
-            </div>
-            <a class="button" href="https://github.com/Mithun-08/homeLab" target="_blank">
-              <span class="button-text">GitHub</span>
-              <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
-            </a>
+      <article class="tour">
+        <figure class="scene travel">
+          <div class="window">
+            <img loading="lazy" src="assets/images/makemytour.webp" srcset="assets/images/tour-small.webp 800w, assets/images/makemytour.webp 1440w" sizes="(max-width: 760px) 80vw, 65vw" width="1440" height="653" alt="MakeMyTour homepage with its destination and package search form">
           </div>
-          <div class="project-card reveal">
-            <img src="./assets/images/wifitracker.jpg" class="project-image">
-            <div class="project-card-text-container">
-              <div class="subheader-text project-title">Wifi-Tracker</div>
-              <div class="body-text" style="padding-bottom: 18px;">A 3-tier web app that monitors real-time Wi-Fi usage per device using packet sniffing. Built with Python Flask, MySQL, and Chart.js — features a live dashboard for tracking network traffic and managing users.</div>
-            </div>
-            <a class="button" href="https://github.com/Mithun-08/Wifi-Tracker" target="_blank">
-              <span class="button-text">GitHub</span>
-              <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
-            </a>
+          <img class="phone" src="assets/images/tour-login.webp" loading="lazy" alt="MakeMyTour login page at mobile width" width="440" height="590">
+          <a class="zoom glass" href="assets/images/makemytour.webp" aria-label="Enlarge MakeMyTour homepage" data-caption="MakeMyTour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></a>
+          <figcaption class="glass">Frontend captures · Desktop &amp; mobile</figcaption>
+        </figure>
+        <div class="project">
+          <div>
+            <p class="label">01 &nbsp; / &nbsp; Team project · Backend</p>
+            <h3>MakeMyTour</h3>
+            <p class="stack">Node.js &nbsp; / &nbsp; MySQL &nbsp; / &nbsp; JavaScript</p>
+          </div>
+          <div>
+            <p>Tour providers need to publish a trip, its itinerary, and available dates together. I built the provider APIs for our travel booking app so those records are saved in a single MySQL transaction.</p>
+            <details>
+              <summary>Transaction &amp; access tests <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+              <p>The API creates the package first, then uses its ID for the itinerary and availability rows. If a write fails, the transaction rolls back.</p>
+              <p>I also wrote route tests for unauthenticated requests, the wrong account role, and attempts to edit another provider’s package. The reporting API scopes booking and revenue totals to the signed-in provider.</p>
+              <a class="textlink" href="https://github.com/Mithun-08/MakeMyTour/blob/main/tests/providerPackages.routes.test.js">Read the tests <svg aria-hidden="true"><use href="#out"/></svg></a>
+            </details>
+            <a class="textlink" href="https://github.com/Mithun-08/MakeMyTour">View repository <svg aria-hidden="true"><use href="#out"/></svg></a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <!-- RESUME SECTION -->
-      <div id="resume-section" class="reveal">
-        <span class="subheader-text">Resume</span>
-
-        <div class="resume-section-content">
-
-          <!-- EDUCATION -->
-          <div class="resume-category">
-            <span class="resume-category-title">Education</span>
-            <div class="resume-item">
-              <div class="resume-item-header">
-                <span class="resume-item-title">Bachelor of Computer Science</span>
-                <span class="resume-item-date">2024 — Present</span>
-              </div>
-              <span class="resume-item-subtitle">Shiv Nadar University Chennai</span>
-              <div class="body-text">Studying core CS fundamentals — data structures, algorithms, operating systems, and computer networks. Building personal projects on the side.</div>
-            </div>
-          </div>
-
-          <!-- EXPERIENCE -->
-          <!--
-          <<div class="resume-category">
-            <span class="resume-category-title">Experience</span>
-            <div class="resume-item">
-              <div class="resume-item-header">
-                <span class="resume-item-title">Homelab Engineer</span>
-                <span class="resume-item-date">2023 — Present</span>
-              </div>
-              <span class="resume-item-subtitle">Personal Projects</span>
-              <div class="body-text">Built and maintained a self-hosted home server running applications via Docker and Cloudflare Tunnel with custom domain routing. Exploring AWS and Kubernetes.</div>
-            </div>
-          </div>
-          -->
-
-          <!-- SKILLS -->
-          <div class="resume-category">
-            <span class="resume-category-title">Skills</span>
-            <div class="resume-skills-grid">
-              <div class="resume-skill-tag">Python</div>
-              <div class="resume-skill-tag">JavaScript</div>
-              <div class="resume-skill-tag">C</div>
-              <div class="resume-skill-tag">Flask</div>
-              <div class="resume-skill-tag">MySQL</div>
-              <div class="resume-skill-tag">React Native</div>   
-              <div class="resume-skill-tag">Docker</div>
-              <div class="resume-skill-tag">AWS</div>
-              <div class="resume-skill-tag">Cloudflare</div>
-              <div class="resume-skill-tag">Git</div>
-              <div class="resume-skill-tag">Linux</div>
-              <div class="resume-skill-tag">Computer Network</div>
-            </div>
-          </div>
-
-          <!-- TODO - Replace # with the path to your resume PDF e.g. "./assets/Mithun_Resume.pdf" -->
-          <a class="button" href="https://resume.mithn.in" target="_blank" style="align-self: center;">
-            <span class="button-text">Download Full Resume</span>
-            <!--<image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>-->
-          </a>
-
+      <article class="feature secure">
+        <figure class="scene pipeline">
+          <img src="assets/images/signing.svg" loading="lazy" width="660" height="620" alt="Jenkins runs Maven checks and tests, builds with Podman, publishes to GitHub Container Registry, then signs the image with Cosign using a Google identity token.">
+          <figcaption class="glass">Jenkins pipeline · Signing flow</figcaption>
+        </figure>
+        <div class="copy">
+          <p class="label">02 &nbsp; / &nbsp; Security · Proof of concept</p>
+          <h3>Secure App</h3>
+          <p class="stack">Jenkins &nbsp; / &nbsp; Maven &nbsp; / &nbsp; Podman &nbsp; / &nbsp; Cosign</p>
+          <p>How can someone check who built a container image? I used a small Java application to work through the steps of signing an image in a Jenkins pipeline.</p>
+          <details>
+            <summary>What the signature covers <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+            <p>Maven checks the dependency lockfile before testing the app. Podman builds and pushes the image. Cosign uses a short-lived identity token to sign it, with a record in the Rekor transparency log.</p>
+            <p>A consumer can check the signature against the expected identity. This proof of concept stops at signing. It doesn’t enforce verification at deployment.</p>
+          </details>
+          <a class="textlink" href="https://github.com/Mithun-08/secure-app">View repository <svg aria-hidden="true"><use href="#out"/></svg></a>
         </div>
-      </div>
+      </article>
 
+      <article class="feature deploy">
+        <figure class="scene release">
+          <img src="assets/images/release.svg" loading="lazy" width="660" height="620" alt="A push to main starts GitHub Actions. It builds an Nginx image, pushes it to Docker Hub, then connects over SSH to run Docker Compose on the home server.">
+          <figcaption class="glass">Deployment workflow · Push to main</figcaption>
+        </figure>
+        <div class="copy">
+          <p class="label">03 &nbsp; / &nbsp; Automation</p>
+          <h3>Résumé delivery</h3>
+          <p class="stack">GitHub Actions &nbsp; / &nbsp; Docker &nbsp; / &nbsp; Nginx</p>
+          <p>I wanted one résumé link that would stay current. Now a Git push packages the PDF and its viewer into an Nginx image and triggers an update on my home server.</p>
+          <details>
+            <summary>From push to publication <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+            <p>GitHub Actions builds and publishes the image to Docker Hub. The last step connects over SSH and runs Docker Compose to pull the image and start the updated site.</p>
+            <a class="textlink" href="https://resume.mithn.in">Open résumé <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </details>
+          <a class="textlink" href="https://github.com/Mithun-08/resume">View repository <svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </article>
+    </section>
+
+    <section id="homelab" class="lab">
+      <div class="frame">
+        <p class="label marker">04 &nbsp; / &nbsp; Infrastructure · Homelab</p>
+        <div class="lab-head">
+          <h2 class="display reveal">Inside <em>Nimbus</em></h2>
+          <p>This portfolio lives on a headless mini PC at home. I started with a shortage of cloud storage and ended up building a small network of services.</p>
+        </div>
+        <figure class="scene monitor">
+          <picture>
+            <source media="(max-width: 600px)" srcset="assets/images/nimbus-mobile.webp" width="720" height="1414">
+            <img loading="lazy" src="assets/images/nimbus-monitor.webp" srcset="assets/images/nimbus-small.webp 960w, assets/images/nimbus-monitor.webp 1878w" sizes="(max-width: 1500px) 79vw, 1200px" width="1878" height="907" alt="Beszel charts showing CPU and memory usage for the host and Docker containers">
+          </picture>
+          <a class="zoom glass" href="assets/images/nimbus-monitor.webp" aria-label="Enlarge Beszel charts" data-caption="Beszel charts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></a>
+          <figcaption>Beszel &nbsp; / &nbsp; Monitoring snapshot</figcaption>
+        </figure>
+        <div class="notes">
+          <div><h3>Storage</h3><p>I reused a laptop hard drive for storage. Nextcloud handles files and Immich manages photos, each in its own Docker Compose stack on Ubuntu Server.</p></div>
+          <div><h3>Connectivity</h3><p>Carrier-grade NAT complicates inbound connections. I use Cloudflare Tunnel for web traffic and a private network coordinated by Headscale for administration.</p></div>
+          <div>
+            <h3>Monitoring</h3>
+            <p>Uptime Kuma checks whether services respond. Beszel lets me compare resource use across the host and individual containers when I need to investigate a change.</p>
+            <a class="textlink" href="https://status.mithn.in/">Check service status <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </div>
+        <a class="textlink" href="https://github.com/Mithun-08/homeLab">Explore the homelab <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </section>
+
+    <section id="tools" class="chapter frame tools">
+      <h2 class="label marker">Tools &amp; practice</h2>
+      <dl>
+        <div><dt>Backend</dt><dd>Node.js, JavaScript, MySQL, Java</dd></div>
+        <div><dt>Infrastructure</dt><dd>Ubuntu Server, Docker Compose, Podman, Nginx</dd></div>
+        <div><dt>Networking</dt><dd>Cloudflare Tunnel, Headscale, SSH</dd></div>
+        <div><dt>Build &amp; release</dt><dd>GitHub Actions, Jenkins, Maven, Cosign</dd></div>
+      </dl>
+    </section>
+    <section class="frame chapter education" id="resume-section">
+      <h2 class="label marker">Education</h2>
+      <div>
+        <h3>Shiv Nadar University, <em>Chennai</em></h3>
+        <p>B.Tech Computer Science and Engineering (IoT)</p>
+        <p>My interests include embedded systems, computer networks, cybersecurity, and cloud infrastructure.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="frame">
+      <p class="label marker">Contact</p>
+      <h2 class="display reveal">Let’s <em>talk.</em></h2>
+      <a class="email" href="mailto:imithunprabhu@gmail.com">imithunprabhu@gmail.com <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <div class="footer-links">
+        <a href="https://github.com/Mithun-08">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+        <a href="https://www.linkedin.com/in/mithunprabhur/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+        <a href="https://resume.mithn.in">Résumé <svg aria-hidden="true"><use href="#out"/></svg></a>
+        <a href="#top">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
     </div>
-
-    <!-- FOOTER -->
-    <div id="footer">
-      <!-- 
-        TODO - Change href to your Instagram account (can also delete entire "a" element if no Instagram) 
-
-        This should be the same across all pages.
-      -->
-      <a class="icon-link" target="_blank" href="https://www.instagram.com/_mithun._r/">
-        <image src="./assets/icons/instagram.svg" class="footer-icon"/>
-      </a>
-      <!-- 
-        TODO - Change href to your Twitter account (can also delete entire "a" element if no Twitter) 
-      
-        This should be the same across all pages.
-      -->
-      <a class="icon-link" target="_blank" href="https://www.linkedin.com/in/mithunprabhur/">
-        <image src="./assets/icons/linkedin.svg" class="footer-icon"/>
-      </a>
-      
-      <a class="icon-link" target="_blank" href="https://github.com/Mithun-08/">
-        <image src="./assets/icons/github.svg" class="footer-icon"/>
-      </a>
-      <!-- 
-        TODO - Change the email after "mailto" to your contact email 
-      
-        This should be the same across all pages.
-      -->
-      <a class="icon-link" href="mailto:imithunprabhu@gmail.com">
-        <image src="./assets/icons/mail.svg" class="footer-icon"/>
-      </a>
-    </div>
-
-	</body>
+  </footer>
+  <dialog aria-label="Project image">
+    <section tabindex="0" aria-label="Image area"></section>
+    <div><span></span><button type="button" class="scale" aria-pressed="false" aria-label="100% image size">100%</button><button type="button" class="close">Close</button></div>
+  </dialog>
+</body>
 </html>

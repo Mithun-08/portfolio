@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 620" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0H32V32" stroke="#934025" opacity=".22"/>
+    </pattern>
+    <linearGradient id="paper" x2=".28" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff5f0"/></linearGradient>
+    <g id="sheet">
+      <path d="M-91-106h133l49 49v163H-91Z" fill="url(#paper)" stroke="#2c1c16" stroke-width="2"/>
+      <path d="M42-106v49h49" stroke="#2c1c16" stroke-width="2"/>
+    </g>
+    <g id="port"><circle r="8" fill="#fe5b12" stroke="#442416" stroke-width="2"/><circle r="3" fill="white"/></g>
+  </defs>
+  <path fill="url(#grid)" d="M0 0h660v620H0z"/>
+  <g transform="translate(166 206)">
+    <use href="#sheet" transform="rotate(-12) translate(-10 10)"/>
+    <use href="#sheet" transform="rotate(-6) translate(-4 6)"/>
+    <use href="#sheet"/>
+    <path d="M-62-67h69" stroke="#ff612b" stroke-width="13"/>
+    <path stroke="#36211d" stroke-width="4" d="M-63-30h125M-63-14h98m-98 34h125M-63 36h109m-109 16h116M-63 68h56"/>
+  </g>
+  <g stroke="#3b2117" stroke-width="2.4">
+    <path d="M257 155h108l-10-9m10 9-10 9M486 194v94l-9-10m9 10 9-10M486 352v92q0 16-16 16H325l10-9m-10 9 10 9"/>
+    <rect x="369" y="119" width="234" height="75" rx="38" fill="#fff5ee"/>
+    <rect x="375" y="291" width="222" height="65" rx="32" fill="#fff5ee"/>
+    <rect x="51" y="423" width="270" height="74" rx="37" fill="#251e1b"/>
+  </g>
+  <use href="#port" x="257" y="155"/><use href="#port" x="486" y="194"/><use href="#port" x="486" y="356"/>
+  <g fill="#35251e" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">
+    <text x="486" y="164">GitHub Actions</text>
+    <text x="486" y="332">Docker Hub</text>
+    <text x="186" y="468" fill="white">Docker Compose</text>
+    <text x="166" y="366">Résumé PDF</text>
+  </g>
+  <g font-family="monospace" fill="#532e21" font-size="17">
+    <text x="305" y="131" text-anchor="middle">push</text>
+    <text x="502" y="251">image</text>
+    <text x="352" y="437">pull</text>
+    <text x="186" y="530" text-anchor="middle">home server</text>
+  </g>
+  <path d="M373 184Q303 239 303 313V402L275 422" stroke="#512817" stroke-width="2" stroke-dasharray="5 7"/>
+  <text x="315" y="379" font-family="monospace" fill="#532e21" font-size="18">SSH</text>
+</svg>
