@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 620" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r=".95" fill="#b6bbdf" opacity=".27"/>
+    </pattern>
+    <linearGradient id="shell" x2=".3" y2="1"><stop stop-color="#555562"/><stop offset="1" stop-color="#222229"/></linearGradient>
+    <linearGradient id="edge" x2=".8" y2="1"><stop stop-color="#b8b9cb"/><stop offset=".6" stop-color="#6c6d7c"/><stop offset="1" stop-color="#454753"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#9b9cab"/><stop offset="1" stop-color="#f8f8fa"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#ff6326" stop-opacity=".8"/><stop offset="1" stop-color="#ff6326" stop-opacity="0"/></radialGradient>
+    <g id="tile">
+      <rect x="-53" y="-49" width="106" height="106" rx="28" fill="#101015"/>
+      <rect x="-53" y="-53" width="106" height="106" rx="28" fill="url(#shell)" stroke="url(#edge)" stroke-width="2"/>
+    </g>
+    <g id="signal"><circle r="18" fill="url(#light)"/><circle r="5" fill="#ff843f" stroke="#ffd8b6"/></g>
+  </defs>
+  <path fill="url(#dots)" d="M0 0h660v620H0z"/>
+  <g stroke="url(#line)" stroke-width="2.5">
+    <path d="M206 143H452m-14-9 12 9-12 9M505 196v7m0 40v38q0 22-22 22H177q-22 0-22 22v50l-9-12m9 12 9-12M208 431H452m-14-9 12 9-12 9"/>
+  </g>
+  <g stroke="#f9f9fd" stroke-width="4">
+    <g transform="translate(155 143)">
+      <use href="#tile" stroke="none"/>
+      <path d="m-12-17-18 17 18 17m24-34L30 0 12 17M5-24-5 24"/>
+    </g>
+    <g transform="translate(505 143)">
+      <use href="#tile" stroke="none"/>
+      <path d="m0-28 26 14v28L0 28l-26-14v-28Zm0 56V0l26-14M0 0l-26-14m13-7 26 14v10"/>
+    </g>
+    <g transform="translate(155 431)">
+      <use href="#tile" stroke="none"/>
+      <rect x="-28" y="-24" width="56" height="20" rx="5"/><rect x="-28" y="4" width="56" height="20" rx="5"/>
+      <path d="M-17-14h1m-1 28h1M6-14h11M6 14h11"/>
+    </g>
+    <g transform="translate(505 431)">
+      <circle r="120" fill="url(#light)" stroke="none"/>
+      <rect x="-53" y="-49" width="106" height="106" rx="28" fill="#a0370c" stroke="none"/>
+      <rect x="-53" y="-53" width="106" height="106" rx="28" fill="#f65b22" stroke="#ffc09c" stroke-width="1.7"/>
+      <path d="m0-29 25 10v15Q25 17 0 30-25 17-25-4v-15ZM-11-1l8 8 15-16"/>
+    </g>
+  </g>
+  <path d="M330 379v19h127l-8-6m8 6-8 6" stroke-width="2" stroke="#ffb589" stroke-dasharray="4 4"/>
+  <use href="#signal" x="330" y="143"/><use href="#signal" x="330" y="303"/><use href="#signal" x="330" y="431"/>
+  <g fill="#fff" text-anchor="middle" font-family="Arial,sans-serif" font-size="22">
+    <text x="155" y="232">Maven checks</text><text x="505" y="232">Podman build</text>
+    <text x="155" y="525">Push to GHCR</text><text x="505" y="525">Sign with Cosign</text>
+  </g>
+  <g font-family="monospace" font-size="16" text-anchor="middle" fill="#c6c7d1" letter-spacing="3">
+    <text x="330" y="57">JENKINS</text>
+    <text x="330" y="365" letter-spacing="0" fill="#ffd7bd">Google identity</text>
+  </g>
+</svg>

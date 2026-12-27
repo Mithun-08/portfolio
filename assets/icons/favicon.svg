@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Mithun Prabhu R.</title>
+  <defs>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#39393d"/>
+      <stop offset="1" stop-color="#121214"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ink)" d="M32 0C48 0 54 0 59 5S64 16 64 32 64 54 59 59 48 64 32 64 10 64 5 59 0 48 0 32 0 10 5 5 16 0 32 0Z"/>
+  <!-- Instrument Serif Italic, optically strengthened for small sizes. -->
+  <g fill="#f8f8f6">
+    <path transform="scale(.92 1)" d="M25 54Q23.5 54 23.5 52L22.7 21L15 47Q14 50.5 17 51L18.5 51.3Q21 52 19 54H6Q5 52 7 51.5L9 51Q10.8 50.5 12 46.5L20 17Q21 14 18.5 13.5L17 13.2Q15 13 16 10.5H27Q29 10.5 29 12.5L29.5 41L44 12Q45 10.5 46.5 10.5H57Q58 12.7 56 13.2L54 13.5Q52 14 51.5 17L45.5 48Q45 50.5 47 51L48.5 51.3Q51 52 49 54H34Q33 52 35 51.5L37 51Q39 50.5 39.5 48L45 20.5L28.5 52.5Q28 54 26.5 54Z"/>
+    <circle cx="54" cy="50" r="4"/>
+  </g>
+</svg>
